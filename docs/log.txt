@@ -1,7 +1,7 @@
 Application started...
-[2026-11-30T05:34:24.506Z] Failed fetching playlist with id: 5ABHKGoOzxkaa28ttQV9sE because of error: Request failed with status code 503
-[2026-11-30T05:34:24.508Z] Failed fetching playlist with id: 0chdKQr18NN9WRI355V8BN because of error: Request failed with status code 503
-[2026-11-30T05:34:24.509Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
-[2026-11-30T05:34:24.518Z] Failed fetching playlist with id: 1ogG7mnh0B6FOakC1NSNKF because of error: Request failed with status code 503
-[2026-11-30T05:34:24.861Z] Featured playlists summary has been saved to featured-playlists.json
-[2026-11-30T05:34:24.862Z] Saved disney songs that slap harder than your mom last night details to ./docs/playlist_details/42UkpxHZzexqaG1T2Wf2yu.json
+[2026-12-01T13:30:26.631Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
+[2026-12-01T13:30:26.632Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
+[2026-12-01T13:30:26.634Z] Failed fetching playlist with id: 0chdKQr18NN9WRI355V8BN because of error: Request failed with status code 503
+[2026-12-01T13:30:26.648Z] Failed fetching playlist with id: 5ABHKGoOzxkaa28ttQV9sE because of error: Request failed with status code 503
+[2026-12-01T13:30:27.110Z] Featured playlists summary has been saved to featured-playlists.json
+[2026-12-01T13:30:27.110Z] Saved Fun Toddler Songs  details to ./docs/playlist_details/1ogG7mnh0B6FOakC1NSNKF.json
