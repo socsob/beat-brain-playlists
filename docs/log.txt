@@ -1,7 +1,7 @@
 Application started...
-[2026-12-05T05:32:42.227Z] Failed fetching playlist with id: 1ogG7mnh0B6FOakC1NSNKF because of error: Request failed with status code 503
-[2026-12-05T05:32:42.229Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
-[2026-12-05T05:32:42.230Z] Failed fetching playlist with id: 0chdKQr18NN9WRI355V8BN because of error: Request failed with status code 503
-[2026-12-05T05:32:42.240Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
-[2026-12-05T05:32:42.857Z] Featured playlists summary has been saved to featured-playlists.json
-[2026-12-05T05:32:42.858Z] Saved Top 100 most streamed songs on Spotify *Updated* details to ./docs/playlist_details/5ABHKGoOzxkaa28ttQV9sE.json
+[2026-12-06T05:12:09.571Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
+[2026-12-06T05:12:10.127Z] Featured playlists summary has been saved to featured-playlists.json
+[2026-12-06T05:12:10.128Z] Saved Top 100 most streamed songs on Spotify *Updated* details to ./docs/playlist_details/5ABHKGoOzxkaa28ttQV9sE.json
+[2026-12-06T05:12:10.128Z] Saved Fun Toddler Songs  details to ./docs/playlist_details/1ogG7mnh0B6FOakC1NSNKF.json
+[2026-12-06T05:12:10.128Z] Saved Today's Rap Hits 2026  details to ./docs/playlist_details/18EmXIwVHNGJPLuTvPKeBG.json
+[2026-12-06T05:12:10.128Z] Saved USA Hits 2026 💛 details to ./docs/playlist_details/0chdKQr18NN9WRI355V8BN.json
