@@ -1,7 +1,7 @@
 Application started...
-[2026-12-17T04:09:57.361Z] Featured playlists summary has been saved to featured-playlists.json
-[2026-12-17T04:09:57.361Z] Saved Top 100 most streamed songs on Spotify *Updated* details to ./docs/playlist_details/5ABHKGoOzxkaa28ttQV9sE.json
-[2026-12-17T04:09:57.361Z] Saved disney songs that slap harder than your mom last night details to ./docs/playlist_details/42UkpxHZzexqaG1T2Wf2yu.json
-[2026-12-17T04:09:57.362Z] Saved Fun Toddler Songs  details to ./docs/playlist_details/1ogG7mnh0B6FOakC1NSNKF.json
-[2026-12-17T04:09:57.362Z] Saved Today's Rap Hits 2027  details to ./docs/playlist_details/18EmXIwVHNGJPLuTvPKeBG.json
-[2026-12-17T04:09:57.362Z] Saved USA Hits 2026 💛 details to ./docs/playlist_details/0chdKQr18NN9WRI355V8BN.json
+[2026-12-18T03:30:39.455Z] Failed fetching playlist with id: 1ogG7mnh0B6FOakC1NSNKF because of error: Request failed with status code 503
+[2026-12-18T03:30:39.456Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
+[2026-12-18T03:30:39.457Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
+[2026-12-18T03:30:39.971Z] Featured playlists summary has been saved to featured-playlists.json
+[2026-12-18T03:30:39.972Z] Saved Top 100 most streamed songs on Spotify *Updated* details to ./docs/playlist_details/5ABHKGoOzxkaa28ttQV9sE.json
+[2026-12-18T03:30:39.972Z] Saved USA Hits 2026 💛 details to ./docs/playlist_details/0chdKQr18NN9WRI355V8BN.json
