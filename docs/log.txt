@@ -1,7 +1,7 @@
 Application started...
-[2026-12-28T04:10:17.967Z] Failed fetching playlist with id: 5ABHKGoOzxkaa28ttQV9sE because of error: Request failed with status code 503
-[2026-12-28T04:10:17.969Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
-[2026-12-28T04:10:17.973Z] Failed fetching playlist with id: 1ogG7mnh0B6FOakC1NSNKF because of error: Request failed with status code 503
-[2026-12-28T04:10:17.974Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
-[2026-12-28T04:10:18.517Z] Featured playlists summary has been saved to featured-playlists.json
-[2026-12-28T04:10:18.518Z] Saved USA Hits 2026 💛 details to ./docs/playlist_details/0chdKQr18NN9WRI355V8BN.json
+[2026-12-29T05:29:54.949Z] Failed fetching playlist with id: 42UkpxHZzexqaG1T2Wf2yu because of error: Request failed with status code 503
+[2026-12-29T05:29:54.953Z] Failed fetching playlist with id: 18EmXIwVHNGJPLuTvPKeBG because of error: Request failed with status code 503
+[2026-12-29T05:29:54.955Z] Failed fetching playlist with id: 1ogG7mnh0B6FOakC1NSNKF because of error: Request failed with status code 503
+[2026-12-29T05:29:54.958Z] Failed fetching playlist with id: 0chdKQr18NN9WRI355V8BN because of error: Request failed with status code 503
+[2026-12-29T05:29:55.370Z] Featured playlists summary has been saved to featured-playlists.json
+[2026-12-29T05:29:55.371Z] Saved Top 100 most streamed songs on Spotify *Updated* details to ./docs/playlist_details/5ABHKGoOzxkaa28ttQV9sE.json
